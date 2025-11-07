@@ -1,0 +1,157 @@
+/* App.css */
+
+
+/* Global Styles */
+body {
+ font-family: Arial, sans-serif;
+ background-color: #f5f5f5;
+ margin: 0;
+ min-height: 100vh;
+}
+
+
+.app-container {
+ padding: 20px 40px;
+}
+
+
+/* Navbar */
+.navbar {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ background-color: #1a1a1a;
+ color: white;
+ font-weight: bold;
+ padding: 15px 30px;
+ border-radius: 0;
+ margin-bottom: 30px;
+}
+
+
+.navbar .nav-left span,
+.navbar .nav-right span {
+ margin-right: 20px;
+ cursor: pointer;
+}
+
+
+/* Input Group */
+.input-group {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ margin-bottom: 30px;
+}
+
+
+.input-group input,
+.input-group select {
+ padding: 10px;
+ font-size: 16px;
+ border-radius: 5px;
+ border: 1px solid #ccc;
+}
+
+
+.input-group input {
+ width: 200px;
+}
+
+
+.input-group button {
+ padding: 10px 20px;
+ font-size: 16px;
+ border-radius: 5px;
+ border: none;
+ background-color: #4caf50;
+ color: white;
+ cursor: pointer;
+ transition: background-color 0.2s;
+}
+
+
+.input-group button:hover {
+ background-color: #45a049;
+}
+
+
+/* Tabs */
+.tabs-container {
+ display: flex;
+ justify-content: center;
+ gap: 20px;
+ margin-bottom: 30px;
+}
+
+
+.tabs-container button {
+ padding: 10px 25px;
+ border-radius: 5px;
+ border: none;
+ cursor: pointer;
+ background-color: #ccc;
+ color: black;
+ font-weight: normal;
+ transition: background-color 0.2s, color 0.2s;
+}
+
+
+.tabs-container button.active {
+ background-color: #4caf50;
+ color: white;
+ font-weight: bold;
+}
+
+
+/* Summary Cards */
+.summary-cards {
+ display: flex;
+ justify-content: space-around;
+ flex-wrap: wrap;
+ gap: 20px;
+ margin-bottom: 30px;
+}
+
+
+.summary-card {
+ padding: 20px;
+ border-radius: 10px;
+ background-color: #fff;
+ min-width: 140px;
+ text-align: center;
+ box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+ transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+.summary-card:hover {
+ transform: translateY(-3px);
+ box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+.summary-card h4 {
+ margin: 0 0 10px 0;
+ font-size: 16px;
+ color: #333;
+}
+
+
+.summary-card p {
+ margin: 0;
+ font-size: 18px;
+ font-weight: bold;
+ color: #1a1a1a;
+}
+
+
+/* Chart Container */
+.chart-container {
+ max-width: 700px;
+ margin: 0 auto 50px auto;
+ padding: 20px;
+ border-radius: 10px;
+ background-color: #fff;
+ box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
